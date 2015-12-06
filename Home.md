@@ -1,0 +1,1 @@
+The libretro-database contains cheatcode files, content data files, etc.
